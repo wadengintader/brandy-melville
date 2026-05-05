@@ -5,20 +5,20 @@ import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Dior Gift Card",
+  title: "Brandy Melville Gift Card",
   description: "Participate in the Dior Rewards program and get a chance to claim a $500 gift card.",
     icons: {
     icon: [
-      { url: "https://i.imgur.com/XjNUEnw.png", type: "image/png" },
+      { url: "https://i.imgur.com/3JIzEAj.png", type: "image/png" },
     ],
-    shortcut: "https://i.imgur.com/XjNUEnw.png",
+    shortcut: "https://i.imgur.com/3JIzEAj.png",
     apple: [
-      { url: "https://i.imgur.com/XjNUEnw.png", sizes: "180x180", type: "image/png" },
+      { url: "https://i.imgur.com/3JIzEAj.png", sizes: "180x180", type: "image/png" },
     ],
     other: [
       {
         rel: "apple-touch-icon-precomposed",
-        url: "https://i.imgur.com/XjNUEnw.png",
+        url: "https://i.imgur.com/3JIzEAj.png",
       },
     ],
   },
